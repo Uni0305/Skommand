@@ -1,5 +1,5 @@
 [versions]
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 minecraft = "26.3"
 skript = "2.17.1"
 
